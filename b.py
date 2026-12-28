@@ -1,0 +1,1 @@
+print("blyat 1")
